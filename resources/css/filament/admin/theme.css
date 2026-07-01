@@ -1,0 +1,10 @@
+@import '../../../../vendor/filament/filament/resources/css/theme.css';
+
+@source '../../../../app/Filament/**/*';
+@source '../../../../resources/views/filament/**/*';
+
+/* Plugin views that use raw Tailwind utility classes not covered by
+   Filament's prebuilt CSS bundle — without these, pages like the Kanban
+   board and calendar render with no layout (flex/grid classes missing). */
+@source '../../../../vendor/relaticle/flowforge/resources/views/**/*';
+@source '../../../../vendor/saade/filament-fullcalendar/resources/views/**/*';
